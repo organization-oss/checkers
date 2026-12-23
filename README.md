@@ -1,0 +1,12 @@
+# 🎮 Checkers
+
+> **Volatility:** high
+
+Play-and-forget checkers game: captures, kings, simple AI, and static UI; no accounts, no progress storage.
+
+- `src/` — game client/engine
+- `src/bots/solver/` — exact solver and baseline
+- `src/bots/model.yaml` — optional learned model
+- `docs/` — game and bot contract
+
+Copy this scaffold and complete the task queue in `docs/issues/`.
